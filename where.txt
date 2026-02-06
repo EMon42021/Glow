@@ -1,0 +1,5 @@
+📱 Android	
+C:\Users\eNU\Desktop\VLC\VLC\build\app\outputs\flutter-apk\app-arm64-v8a-release.apk
+Most modern Android phones
+💻 Windows	C:\Users\eNU\Desktop\VLC\VLC\build\windows\runner\Release\glow.exe
+do not move exe file anywhere its need all files to run
